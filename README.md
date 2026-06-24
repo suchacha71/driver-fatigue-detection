@@ -1,14 +1,29 @@
 # Driver Fatigue Detection
 
-An end-to-end computer vision project for driver fatigue detection. The repository includes dataset manifest construction, PyTorch image-state classification, evaluation reports, MediaPipe facial landmark features, temporal fatigue scoring, realtime webcam inference, and a Streamlit demo.
+An end-to-end computer vision project for driver fatigue detection. This project upgrades a MATLAB webcam eye-state prototype into a Python system with dataset construction, PyTorch training, model evaluation, MediaPipe facial landmarks, temporal fatigue scoring, realtime inference, and a Streamlit dashboard.
+
+![Python Check](https://github.com/suchacha71/driver-fatigue-detection/actions/workflows/python-check.yml/badge.svg)
 
 ## Highlights
 
+- End-to-end workflow from data collection to model evaluation and realtime demo.
 - Eye-state classification with `MobileNetV3-Small`, `ResNet18`, or a small CNN.
 - Realtime facial feature extraction with OpenCV and MediaPipe Face Mesh.
 - Fatigue scoring with EAR, MAR, PERCLOS, continuous eye-closure duration, yawning frequency, and head-pose state.
 - Training reports with classification metrics and confusion matrix.
 - GitHub-ready project structure for resume and portfolio presentation.
+
+## Demo Roadmap
+
+| Module | Status | Description |
+| --- | --- | --- |
+| Dataset builder | Done | Builds CSV manifests from class folders. |
+| Webcam sampler | Done | Collects local open-eye / closed-eye samples. |
+| Training pipeline | Done | Trains MobileNetV3, ResNet18 or SmallCNN. |
+| Evaluation pipeline | Done | Exports metrics and confusion matrix. |
+| Realtime demo | Done | Runs MediaPipe + temporal fatigue scoring. |
+| Streamlit dashboard | Done | Provides a visual webcam interface. |
+| Trained metrics | To be added | Fill in after downloading or collecting data. |
 
 ## Project structure
 
@@ -147,6 +162,8 @@ score = 0.45 * PERCLOS
 ## Resume
 
 Resume-ready bullets are provided in [docs/RESUME.md](docs/RESUME.md).
+
+More project details are available in [docs/PROJECT_REPORT.md](docs/PROJECT_REPORT.md) and [docs/MODEL_CARD.md](docs/MODEL_CARD.md).
 
 ## Privacy
 
