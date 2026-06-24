@@ -1,0 +1,28 @@
+seed: 42
+task_name: eye_state
+num_classes: 2
+class_names:
+  - closed
+  - open
+
+data:
+  manifest: data/processed/eye_manifest.csv
+  image_size: 224
+  val_ratio: 0.15
+  test_ratio: 0.15
+  num_workers: 2
+
+train:
+  model_name: mobilenet_v3_small
+  pretrained: true
+  batch_size: 32
+  epochs: 20
+  learning_rate: 0.0003
+  weight_decay: 0.0001
+  patience: 5
+  label_smoothing: 0.05
+  use_class_weights: true
+
+outputs:
+  checkpoint_dir: outputs/checkpoints
+  report_dir: outputs/reports

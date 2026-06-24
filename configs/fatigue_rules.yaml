@@ -1,0 +1,23 @@
+camera:
+  index: 0
+  width: 1280
+  height: 720
+
+landmarks:
+  ear_threshold: 0.21
+  mar_threshold: 0.62
+  head_pitch_threshold: 18.0
+
+window:
+  seconds: 30
+  fps_fallback: 30
+  closed_eye_seconds: 1.5
+  yawn_cooldown_seconds: 2.0
+
+fatigue_score:
+  perclos_weight: 0.45
+  yawn_weight: 0.25
+  head_pose_weight: 0.20
+  blink_weight: 0.10
+  mild_threshold: 0.35
+  severe_threshold: 0.60
